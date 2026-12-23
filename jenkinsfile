@@ -22,7 +22,7 @@ pipeline {
         }
         stage('image_build') {
             steps {
-                sh 'docker build -t sadik18/frontend:1 .'
+                sh 'docker build -t sadik18/frontend:1 -f dockerfile 2167_orbital'
             }
         }
         stage('image-scan') {
